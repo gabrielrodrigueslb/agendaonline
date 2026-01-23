@@ -3,7 +3,7 @@
 import * as React from "react";
 import { useRouter } from "next/navigation";
 import { Eye, EyeOff, Loader2, Lock, Mail } from "lucide-react";
-import Input from "./ui/Input";
+import Input from "./teste/Input";
 
 interface LoginPayload {
   email: string;
